@@ -1,0 +1,150 @@
+/***** Global Styles *****/
+:root {
+  --main-color: #ff206e;
+  --bg-light-grey: #f1f1f1;
+}
+
+
+body {
+  font-family: "Lato", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-color {
+  color: var(--main-color);
+}
+
+.bg-light-grey {
+  background-color: var(--bg-light-grey);
+}
+
+ul {
+  list-style-type: none;
+}
+
+.main-title .title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.main-title .title h2 {
+  position: absolute;
+  letter-spacing: 10px;
+}
+.main-title .title h3 {
+  color: #cccccc81;
+  letter-spacing: 20px;
+}
+
+/***** End Global Styles *****/
+
+/***** Navbar Styles *****/
+.my-nav .nav-link {
+    position: relative;
+  }
+.my-nav .nav-link.active{
+    color: var(--main-color);
+  }
+  .my-nav .nav-link.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1.5px;
+    background-color: var(--main-color);
+    left: 0;
+    bottom: 0;
+  }
+.my-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1.5px;
+    background-color: var(--main-color);
+    left: 0;
+    bottom: 0;
+    transition: all 0.3s ease-in-out;
+  }
+.my-nav .nav-link:hover::after {
+    width: 100%;
+  }
+
+/***** End Navbar Styles *****/
+
+/***** Header Styles *****/
+.home{
+    height: 100vh;
+    background: url("../images/header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+  .home .header-content{
+    color: white;
+  }
+.home .header-content .header-icons a{
+  border: 1px solid #555;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+/***** End Header Styles *****/
+
+/***** Testmonial Styles *****/
+.testmonial .carousel .chef-img img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transform: translateY(50%);
+}
+
+.testmonial .carousel .chef h3 {
+  position: relative;
+}
+.testmonial .carousel .chef h3::after {
+  content: "";
+  width: 70px;
+  height: 2px;
+  background-color: #000;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.carousel .carousel-indicators [data-bs-target]{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    text-indent: unset;
+}
+
+/***** End Testmonial Styles *****/
+
+
+/***** Testmonial Styles *****/ 
+/****** Services Styles *****/
+.services .nav .nav-link.active{
+    color: #fff;
+}
+.services .nav .nav-link{
+    color: #000;
+}
+/***** End Services Styles *****/
+
